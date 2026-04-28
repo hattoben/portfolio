@@ -1,0 +1,60 @@
+/* Base styles */
+body {
+    background-color: #0f0f0f;
+    color: #84c754;
+    font-family: Inconsolata, monospace;
+    margin: 0;
+    padding: 2rem;
+    min-height: 100vh;
+}
+/* right-aligned nav bar */
+.navbar {
+    background-color: #494949;
+    width: 65%;
+    height: auto;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+/* Centered content wrapper */
+.wrapper {
+    max-width: 850px;
+    width: 70%;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: justify;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+    color: #84c754;
+    text-align: center;
+}
+
+/* Paragraphs */
+p {
+    line-height: 1.7;
+    margin-bottom: 1.2rem;
+}
+
+/* Lists */
+ul {
+    list-style-type: circle;
+}
+
+/* Links */
+a:link {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+a:visited {
+    color: #bebebe;
+    text-decoration: underline;
+}
+
+a:hover {
+    color: #6de919;
+    text-decoration: none;
+}
