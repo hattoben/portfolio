@@ -17,6 +17,13 @@ body {
     text-align: center;
 }
 
+/* IMG Container */
+.image-container {
+  display: flex;
+  justify-content: center; /* Centers horizontally */
+  align-items: center;     /* Centers vertically (if container has a height) */
+}
+
 /* Centered content wrapper */
 .wrapper {
     max-width: 850px;
